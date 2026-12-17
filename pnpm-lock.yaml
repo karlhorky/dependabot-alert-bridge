@@ -192,8 +192,8 @@ importers:
         specifier: 10.0.19
         version: 10.0.19
       '@octokit/webhooks':
-        specifier: 14.3.0
-        version: 14.3.0
+        specifier: 14.4.0
+        version: 14.4.0
       '@octokit/webhooks-types':
         specifier: 7.6.1
         version: 7.6.1
@@ -543,8 +543,8 @@ packages:
     resolution: {integrity: sha512-S8u2cJzklBC0FgTwWVLaM8tMrDuDMVE4xiTK4EYXM9GntyvrdbSoxqDQa+Fh57CCNApyIpyeqPhhFEmHPfrXgw==}
     deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
-  '@octokit/webhooks@14.3.0':
-    resolution: {integrity: sha512-fDVM5r8BlsgPCOm/GcA62SwVyee/xD//K77srXGejfrfvVJXAaUFKfwizM4wN4/SK4SbFEYXgA+BWu71oJPRbQ==}
+  '@octokit/webhooks@14.4.0':
+    resolution: {integrity: sha512-57GZHV1NpPeBw3I9q/R1RD0uvh0EJm5perGiGmJayUwlPMDhlx8DYYS/CNBYtA23O/0OLmc82YJI+RKp6pcLXw==}
     engines: {node: '>= 20'}
 
   '@sonarsource/analyzer-commons-configurations@2.31.0-5284':
@@ -2090,7 +2090,7 @@ snapshots:
 
   '@octokit/webhooks-types@7.6.1': {}
 
-  '@octokit/webhooks@14.3.0':
+  '@octokit/webhooks@14.4.0':
     dependencies:
       '@octokit/openapi-webhooks-types': 12.2.0
       '@octokit/request-error': 7.1.2
